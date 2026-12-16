@@ -15,7 +15,7 @@
     "label": "Because Music",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/6d0776f1-d02c-42d9-ab8a-c1b31384cf72",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Hildegard von Blingin’",
@@ -33,99 +33,25 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/e597b629-966b-4c64-94e6-2adf86eb3180",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Passenger 10",
+    "artist": "MonoNeon",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "Elvera",
-    "release_type": "Single",
-    "release_date": "2026-12-11",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Enormous Tunes",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/9f8c4de9-a2d0-40fe-91a4-43ae20268c19",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Crown Lands",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Apocalypse",
-    "release_type": "Album",
-    "release_date": "2026-12-11",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Inside Out Music",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/05da14bb-d116-467e-864a-fc049f4ede41",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Murda Beatz",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Keep God First (10 Year Anniversary)",
-    "release_type": "Album",
-    "release_date": "2026-12-10",
-    "primary_genre": "Hip-Hop",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Murda Beatz Recordings",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/c4c0e3bc-7417-40a1-8bbb-43e499a73d6f",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Kirby HateBerry",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Inverse Galatea",
+    "artist_province": "QC",
+    "release_title": "And Go POOF...!",
     "release_type": "Single",
     "release_date": "2026-12-08",
-    "primary_genre": "Other",
+    "primary_genre": "R&B / Soul",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Agavond Records",
+    "label": "Mononeon",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/05ba8dba-f834-46a8-a98b-6547390ed208",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Hanging Stars",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Bliss",
-    "release_type": "EP",
-    "release_date": "2026-12-08",
-    "primary_genre": "Rock",
-    "subgenres": [
-      "Rock"
-    ],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/c6918965-c206-479c-9abd-003882e38a43",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/697046b6-770e-4a68-b9df-c85121413993",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "ATTLAS & Mango",
@@ -143,7 +69,7 @@
     "label": "Monstercat",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/4dfc7a2a-2b7b-4c7a-8b45-81a1eb5509b2",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Wordburglar",
@@ -161,15 +87,15 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/116ffe2d-8c5e-42fd-b5d5-c442a618eac4",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "The Trews",
+    "artist": "Bryan Adams",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "NS",
-    "release_title": "Xmas (Merry Christmas) / Run Rudolph Run",
-    "release_type": "Single",
+    "artist_province": "BC",
+    "release_title": "A Great Big Holiday Jam '26",
+    "release_type": "Album",
     "release_date": "2026-12-07",
     "primary_genre": "Rock",
     "subgenres": [],
@@ -178,8 +104,8 @@
     ],
     "label": "Bad Records",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/d3226c03-a3e2-4d55-8100-929b06d142e3",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/1cea66d4-bd67-425f-a8af-9e2e18a4ae58",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Dead Lights",
@@ -197,32 +123,14 @@
     "label": "darkTunes Music Group",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/c4708aec-6728-420c-aefc-a76c8b7b1c37",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Theory of a Deadman",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "BC",
-    "release_title": "Winnebago (Lay Low) Van Life Mix (alternative mix)",
-    "release_type": "Single",
-    "release_date": "2026-12-04",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "[no label]",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/74b8291b-3211-435c-b923-c2e222f1e579",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Delerium & Inna Walters",
+    "artist": "Halo Boy",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Apocalypse",
+    "release_title": "HELLO",
     "release_type": "Single",
     "release_date": "2026-12-04",
     "primary_genre": "Other",
@@ -230,10 +138,28 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Metropolis Records",
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/aeb1e61a-61c3-4e21-b2c5-630e012747bc",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Armin van Buuren & SACHA",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Everlasting (W&W Out-A-Space remix)",
+    "release_type": "Single",
+    "release_date": "2026-12-04",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Armada Music",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/73a82610-58f7-4eac-8957-c25219e3f694",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/f30e5413-b605-4ae9-850e-9bc857720a12",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Breaking Benjamin",
@@ -251,25 +177,7 @@
     "label": "BMG",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/d2d88f74-a2e6-4491-a5fa-8827551f20e0",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Rush",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Rush",
-    "release_type": "Album",
-    "release_date": "2026-12-04",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Mobile Fidelity Sound Lab",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/ce9c6ccc-83d2-45b1-9518-7ba4d58e0caa",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Rush",
@@ -287,7 +195,79 @@
     "label": "Mobile Fidelity Sound Lab",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e0eea26f-fa4d-4ca5-a159-08cf39006139",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Rush",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Rush",
+    "release_type": "Album",
+    "release_date": "2026-12-04",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Mobile Fidelity Sound Lab",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/ce9c6ccc-83d2-45b1-9518-7ba4d58e0caa",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "I Prevail",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Violent Nature (deluxe)",
+    "release_type": "Album",
+    "release_date": "2026-12-04",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Fearless Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/f78e82ab-7f42-4204-a8ed-455f25d84a61",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "The Halo Effect",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Mechanism of Loss",
+    "release_type": "Single",
+    "release_date": "2026-12-03",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Nuclear Blast",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/84808a40-79d6-43d2-8f66-1d0493dbe582",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Death From Above 1979",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Escape From Steeltown",
+    "release_type": "Single",
+    "release_date": "2026-12-02",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Last Gang Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/5ebb206e-0346-4a72-9f8e-324a1c805d52",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "L’Arc〜en〜Ciel",
@@ -305,7 +285,25 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/45c137a3-2619-471f-9488-db65ce543363",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Infant Annihilator",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "The Somnial Plunge Into Cyclic Ebullition",
+    "release_type": "Album",
+    "release_date": "2026-12-01",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/061a9d6a-8059-412a-97fa-ca4cae2e2867",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Walk off the Earth",
@@ -323,7 +321,25 @@
     "label": "DOOGOOD",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/59fe03de-d995-4bea-b9c8-4adf4d7dab06",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Pent Up Pup",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "marking behaviour",
+    "release_type": "Single",
+    "release_date": "2026-11-30",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/e13d4a37-94f4-4d3a-a52c-820ecde6c8ae",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "The Fox & Picture Talk",
@@ -341,7 +357,7 @@
     "label": "The Jazz Hop Café",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/dda161e1-93b1-42f9-9ab3-3118f1925e37",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Stygian Prism",
@@ -359,25 +375,79 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/c4dcc7f2-24ee-4ac4-b19a-67b8a0fa07d0",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Nicky Romero & VIVID",
+    "artist": "Walk Off the Earth",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Christmas Actually - EP",
+    "release_type": "Album",
+    "release_date": "2026-11-30",
+    "primary_genre": "Pop",
+    "subgenres": [],
+    "platforms": [
+      "iTunes"
+    ],
+    "label": "",
+    "independent": false,
+    "source_url": "https://music.apple.com/ca/album/christmas-actually-ep/6812896712?uo=4",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Shlomo Yakov Weber",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Higher & Higher",
+    "release_title": "א שטיקל דברי יואל",
     "release_type": "Single",
+    "release_date": "2026-11-28",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/f80fa988-cef2-43e1-850e-371f880ef643",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Nelly Furtado",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "The Shadow Sessions: Songs From Loose",
+    "release_type": "Album",
+    "release_date": "2026-11-27",
+    "primary_genre": "Pop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Universal Music Canada",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/f20210e0-fc32-4ebb-9df6-afb5a9411199",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Pent Up Pup",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "INTRASONA",
+    "release_type": "Album",
     "release_date": "2026-11-27",
     "primary_genre": "Other",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Protocol Recordings",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/af04f07f-2822-416a-a550-c9f5eeec6847",
-    "date_added": "2026-12-15"
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/eec1619f-1884-4bd1-874e-063196c2b507",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Marty Grimes",
@@ -395,43 +465,25 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/558b4e42-184b-4145-9983-20e9be350eca",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Fernie",
+    "artist": "Preston Pablo",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "QC",
-    "release_title": "Ritual EP",
+    "artist_province": "ON",
+    "release_title": "All At Once",
     "release_type": "EP",
     "release_date": "2026-11-27",
-    "primary_genre": "R&B / Soul",
+    "primary_genre": "Hip-Hop",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Space Textures",
+    "label": "Universal Music Canada",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/b342987f-9ef1-4f27-b57f-e5b24cf41ff1",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Daragh Fleming & Throwing Snow",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "The Cure/Reprieve",
-    "release_type": "Single",
-    "release_date": "2026-11-27",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/05ae3cdf-9610-42b5-bbd4-c60bc6c9abc4",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/168f8f22-73cf-4e69-8081-1405cd8d2b3b",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Tamia",
@@ -449,7 +501,7 @@
     "label": "",
     "independent": false,
     "source_url": "https://music.apple.com/ca/album/let-it-snow-single/6839923109?uo=4",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Harrison",
@@ -467,7 +519,7 @@
     "label": "",
     "independent": false,
     "source_url": "https://music.apple.com/ca/album/diamonds-single/6835402401?uo=4",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Grimes",
@@ -485,79 +537,25 @@
     "label": "4AD",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/57684525-a4e6-4402-85b0-04ba17117647",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Priya Ragu",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Madras",
-    "release_type": "Album",
-    "release_date": "2026-11-26",
-    "primary_genre": "R&B / Soul",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "AWAL Recordings",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/f0269d1a-63ab-421d-85a2-6d5edd36798e",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Virtual Snow",
+    "artist": "Infant Annihilator",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Impermanence",
-    "release_type": "EP",
+    "release_title": "The Tale of The SPICE Begins...",
+    "release_type": "Single",
     "release_date": "2026-11-24",
     "primary_genre": "Other",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Droidmoon Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/49698478-a303-4898-8549-ac9e2cc18da0",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "count, you're lucky stars",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "count, you're lucky stars",
-    "release_type": "Album",
-    "release_date": "2026-11-23",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "",
+    "label": "[no label]",
     "independent": true,
-    "source_url": "https://musicbrainz.org/release/5f725d38-8143-40b0-82ef-6e999eb84dc0",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Gösta Berlings Saga",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Fragment III",
-    "release_type": "Single",
-    "release_date": "2026-11-23",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Pelagic Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/daa5087b-4891-4fbd-bf92-950c9ea869f9",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/ba9c2669-c31d-42c4-98a8-4ff711f558ca",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Sum Lights",
@@ -578,7 +576,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/d990e351-2f0d-47a2-9851-7240b4707007",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Donnoya Drake & Junior Dell & The D-Lites",
@@ -596,7 +594,25 @@
     "label": "Original Gravity",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e72cb27c-81a4-4ebb-a678-8639a4bb0a34",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Säcrifice",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Demo '26",
+    "release_type": "Other",
+    "release_date": "2026-11-21",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Forgotten Tears Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/9564f135-dfe6-4591-888e-5e44a71d54e4",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Loud Luxury & Brando",
@@ -614,7 +630,7 @@
     "label": "Casablanca",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/37e025f5-0baf-48ac-bbae-aa095129dc1d",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "JP Saxe",
@@ -632,25 +648,79 @@
     "label": "StarkerSaxeSongs, LLC",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/f92834fa-573c-4a17-b5f8-c4a042984b30",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Bang on a Can All-Stars",
+    "artist": "Silverstein",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "Sakamoto: 1996",
+    "artist_province": "ON",
+    "release_title": "A Shipwreck in the Sand",
     "release_type": "Album",
     "release_date": "2026-11-20",
-    "primary_genre": "Other",
+    "primary_genre": "Punk",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Cantaloupe Music",
+    "label": "Craft Recordings",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/d53448cc-58ce-4ba8-a62b-25381a1cd986",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/43e29662-e885-4f54-8922-996c7df852ab",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Silverstein",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "When Broken Is Easily Fixed",
+    "release_type": "Album",
+    "release_date": "2026-11-20",
+    "primary_genre": "Punk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Craft Recordings",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/733a95b0-8aca-4fb2-8f4f-00cc3d334009",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Silverstein",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Arrivals & Departures",
+    "release_type": "Album",
+    "release_date": "2026-11-20",
+    "primary_genre": "Punk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Craft Recordings",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/cfa76801-cce9-4093-a34c-0f4ae53b5a6f",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Silverstein",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Discovering the Waterfront",
+    "release_type": "Album",
+    "release_date": "2026-11-20",
+    "primary_genre": "Punk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Craft Recordings",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/9b558a0d-a86b-4788-95e4-c5c559883068",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Grimes",
@@ -668,7 +738,7 @@
     "label": "Eternal Recurrence",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/760d4cb3-f653-40e0-a658-b76acba0ea32",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Julianna Barwick & Mary Lattimore",
@@ -686,14 +756,14 @@
     "label": "Florid Recordings",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e6ab9541-7665-42e0-ba45-c2fa11728395",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Connor Price & Nic D & Paperboys",
+    "artist": "Lost Stories & Jai Dhir & Jonita Gandhi",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Phenomenal",
+    "release_title": "Baag Sunehra",
     "release_type": "Single",
     "release_date": "2026-11-20",
     "primary_genre": "Other",
@@ -701,10 +771,10 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "4 of Clubs LLC",
+    "label": "Bombay Electric Collective",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/da73220f-2d2c-476a-8cd2-27e14257da6b",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/b64f8e29-127c-4c8d-809e-52061d819ff1",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "TALK",
@@ -722,14 +792,50 @@
     "label": "Big Loud Rock",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/1c32fef1-51f8-489c-90bf-f101e9229ce7",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Swallow the Sun & Crown Lands",
+    "artist": "French Braids",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Night Behind the Night",
+    "release_title": "A Portrait of Infinite Choices",
+    "release_type": "Album",
+    "release_date": "2026-11-20",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "French Braids",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/370e27ee-d1dc-4657-90a2-c452afee0c8b",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Tommy Genesis",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "LOOK DON’T TOUCH",
+    "release_type": "Single",
+    "release_date": "2026-11-20",
+    "primary_genre": "Hip-Hop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Today Is Vintage",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/6df64a1a-1932-4395-b571-dbed41dca040",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Shlomo Lipman",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "One Day",
     "release_type": "Single",
     "release_date": "2026-11-19",
     "primary_genre": "Other",
@@ -737,28 +843,28 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Music Theories Recordings",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/2b8520f7-60f4-4d1a-8aaa-172ee185b859",
-    "date_added": "2026-12-15"
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/7c87ede0-f07c-4435-a05f-32b996045252",
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Kirby HateBerry",
+    "artist": "Liza",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "Light In the Darkness",
-    "release_type": "Single",
+    "artist_province": "ON",
+    "release_title": "FIND ME OUT",
+    "release_type": "Album",
     "release_date": "2026-11-18",
-    "primary_genre": "Other",
+    "primary_genre": "R&B / Soul",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Agavond Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/2d50bebe-6193-41e1-ae61-cad85562cfa6",
-    "date_added": "2026-12-15"
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/ecacbac6-584a-40f4-bdd0-9d64e2292702",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Scott Helman",
@@ -776,7 +882,7 @@
     "label": "Fo Fum",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/6a6f821c-5199-4528-b84c-aeabbb9d5626",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Nosaj Thing & Julianna Barwick & Mary Lattimore",
@@ -794,7 +900,7 @@
     "label": "InFiné",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/ae938742-c5fe-4a55-b9db-179778d682bc",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Walk off the Earth",
@@ -812,7 +918,7 @@
     "label": "DOOGOOD",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/75f809ba-0008-44cf-92f0-a5f02a4f4494",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Bull Rush",
@@ -830,7 +936,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/27db8602-aac1-4063-afab-f21fb95ef5b1",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Videomancer & Levia & 重音テト & Fox Rush",
@@ -848,25 +954,7 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/d4232cf1-f6ad-40a1-b92e-123ddfa1ea70",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Anders Højgaard",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Fortæl Mine Børn (Stripped Version)",
-    "release_type": "Single",
-    "release_date": "2026-11-15",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/7e4c6fdb-07b8-431b-bcc2-7a8dd8dca540",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Sivle Talk",
@@ -884,7 +972,7 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/cbd41238-d35a-4d84-958a-5bd95b4205d1",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Ruth B.",
@@ -902,7 +990,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/65145727-223e-4846-a0b4-dc57f61dc0f9",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "bbno$",
@@ -920,43 +1008,7 @@
     "label": "Zero Day Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/86cb70ad-fa51-4b28-ac1c-f1db76dfe144",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Diana Herrera",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "lucky",
-    "release_type": "Single",
-    "release_date": "2026-11-13",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "[no label]",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/c50426a3-55a7-4d1b-a700-4f85132d4de6",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Diana Silvers",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Daughter of Sorts",
-    "release_type": "Album",
-    "release_date": "2026-11-13",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Capitol Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/bbb3ae5a-20fa-4d35-a5b2-18c36ba2af28",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Diana Vaughan",
@@ -974,7 +1026,43 @@
     "label": "Vicious Circle",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/5765e939-df6b-4d14-8ad2-448d1445d3c1",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Diana Herrera",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "lucky",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/c50426a3-55a7-4d1b-a700-4f85132d4de6",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Diana Silvers",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Daughter of Sorts",
+    "release_type": "Album",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Capitol Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/bbb3ae5a-20fa-4d35-a5b2-18c36ba2af28",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "The New Pornographers",
@@ -992,7 +1080,7 @@
     "label": "Merge Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/131fe980-47d8-47ae-bc54-75426a0d116d",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Land of Talk",
@@ -1007,10 +1095,46 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Next Door Records",
+    "label": "Saddle Creek Records",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/907c210e-24df-43e6-b0ff-728414662aa7",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/e38339b5-6b1c-49b5-ae44-bc98babbad5c",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Fucked Up",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Year of the Rooster",
+    "release_type": "Album",
+    "release_date": "2026-11-13",
+    "primary_genre": "Punk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Fucked Up Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/52a938cb-1ec5-4593-8fb2-f46fc55e8e38",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Fucked Up",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Grass Can Move Stones Part 3: Year of the Rooster",
+    "release_type": "Album",
+    "release_date": "2026-11-13",
+    "primary_genre": "Punk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/86d2fc5c-fd71-4656-9e26-7ab9ad0e5c97",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Hildegard von Blingin’",
@@ -1028,7 +1152,115 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/45ba2f36-ea72-4c5c-9141-84170f06a6e9",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Sukha",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "Blink Twice",
+    "release_type": "EP",
+    "release_date": "2026-11-13",
+    "primary_genre": "Hip-Hop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/45f29c18-4591-4c18-9364-ea5baa58ec0e",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "HALŌ & Bonn & FORS",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Now Until Forever",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Armada Music",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/e753c57b-187a-407e-9f8c-8b355bb08dc3",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Au/Ra & Mothica & Halo Boy",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "CRACK! [shattered version]",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Polydor",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/4a5cb6cc-a926-4565-9fe4-16d8cdbab30f",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "MAGIC!",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Take Away the Pain",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/883e22e7-2fbc-48eb-8bd5-a51b0e8674a7",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Death From Above 1979 & Steve Aoki",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Private Lives (Steve Aoki 3LKTR0 remix)",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Last Gang Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/7207aaa2-69f1-42ce-9304-62fba8015f18",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Powered Djs & ZERO SUGAR & Sacha LMS",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Say My Name",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Future House Cloud",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/bf925e6a-e5e0-4af8-805d-761c8af12b71",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Scrufizzer & Machinedrum",
@@ -1046,7 +1278,7 @@
     "label": "IAMSIAM",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/994e732b-aac7-4140-8c39-d4bac9d56999",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "George Frideric Handel & Sabine Devieilhe & Jakub Józef Orliński & Il Pomo d’Oro & Francesco Corti",
@@ -1064,7 +1296,25 @@
     "label": "Erato",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/d36cb57f-594c-4bc0-a91f-d36569aaef59",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Black Doldrums",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Repetition Compulsion",
+    "release_type": "Album",
+    "release_date": "2026-11-13",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Fuzz Club Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/006e82e7-f5a2-4b02-a8f2-fdf2aa57ec32",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Big Rush",
@@ -1082,7 +1332,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/f2fd77fb-f1c8-4a91-b9ec-953ec4d58d68",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "The Band CAMINO",
@@ -1100,7 +1350,25 @@
     "label": "Atlantic",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/1dbce2de-e54b-4c8a-a7a7-637498f23e98",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Shubh",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Never Left",
+    "release_type": "Single",
+    "release_date": "2026-11-13",
+    "primary_genre": "Hip-Hop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Shubh",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/b97f9d42-aae0-4deb-a560-c9be404e3f2a",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Austra",
@@ -1118,7 +1386,7 @@
     "label": "Domino",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e3447ea2-d15a-4a2b-bbe0-859489226cc5",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "The Watchmen",
@@ -1136,25 +1404,7 @@
     "label": "Fifth Kid Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/90df116a-0dc2-42b8-9aa6-ecfaea5ff1e3",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Apashe",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "QC",
-    "release_title": "Pursuit",
-    "release_type": "Single",
-    "release_date": "2026-11-13",
-    "primary_genre": "Electronic",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Majestic Collective",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/558a89c6-58e5-4e65-a90a-aa0afc8b9a6b",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "JK Flesh & Orphx",
@@ -1172,7 +1422,25 @@
     "label": "KR3 Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/6445fab0-ede8-4003-8ad7-51e8fc79bc46",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Alexisonfire",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Push the River",
+    "release_type": "Single",
+    "release_date": "2026-11-12",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Dine Alone Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/eea5cb97-1144-4494-b464-0a7d428b1824",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Frank Buchanan Grimes",
@@ -1190,7 +1458,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/5adbb2ce-4907-4d7b-a4b7-2285d2cd915e",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "CIEL",
@@ -1208,7 +1476,7 @@
     "label": "PHENOMENON RECORD",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/9a549562-799a-4ed4-bd41-0aab56908119",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "一家Dumb Rock!",
@@ -1226,7 +1494,7 @@
     "label": "BUSHIROAD MUSIC",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/3f760d34-be8c-44f9-a619-3f77f2e2453f",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "We're in the Band!",
@@ -1244,7 +1512,25 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/304f9670-b8dd-4d99-beec-84c3909be80c",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Thrust OG & BoFaatBeatz",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Thrust x BoFaat - Go Time!",
+    "release_type": "Album",
+    "release_date": "2026-11-11",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/bc0c228c-74ac-4dc4-a1d3-0aaf862febbe",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "People In The Box",
@@ -1262,25 +1548,7 @@
     "label": "Bauxite Music wy.",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/cba403fa-5963-4d9b-b283-a263f862c59b",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Gran☆Ciel",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Never End (Type-B)",
-    "release_type": "Single",
-    "release_date": "2026-11-10",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "ArcJewel",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/e2e22ed8-c6d5-489a-a349-cbc2ac36583f",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Gran☆Ciel",
@@ -1298,7 +1566,25 @@
     "label": "ArcJewel",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/63aae475-e42f-45dc-b6be-2fd32b5fa037",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Gran☆Ciel",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Never End (Type-B)",
+    "release_type": "Single",
+    "release_date": "2026-11-10",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "ArcJewel",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/e2e22ed8-c6d5-489a-a349-cbc2ac36583f",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "ATTLAS & Mango & MAYLYN",
@@ -1316,25 +1602,25 @@
     "label": "Monstercat",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e139c3c3-8d0a-4046-bb99-8748e71c77aa",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Throwing Snow",
+    "artist": "keep me close to your body i never want to leave your side because i feel safe when im next to you",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Contorta/Catkin",
-    "release_type": "Single",
+    "release_title": "everyday that im without you i feel more and more empty like theres a hole in my body",
+    "release_type": "Unknown",
     "release_date": "2026-11-07",
     "primary_genre": "Other",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "",
+    "label": "[no label]",
     "independent": true,
-    "source_url": "https://musicbrainz.org/release/da79ab07-9ece-420b-a266-455f8c81b8f3",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/c3587da2-d8e0-45b0-b795-9ed56ce48979",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Future & Drake & Travis Scott & Loe Shimmy",
@@ -1352,7 +1638,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/808caf91-9980-4bee-ac27-68ec9d033e77",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Crash Adams & Walk off the Earth",
@@ -1370,7 +1656,43 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/a6a44276-c345-41ce-8749-7b780f486f11",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Alanis Morissette",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "Good Weather for Immaculate Conception",
+    "release_type": "Album",
+    "release_date": "2026-11-06",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/533436df-8597-4cb6-81a8-48ac8b19b556",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Bryan Adams",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "How’s It Goin’",
+    "release_type": "Album",
+    "release_date": "2026-11-06",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/ad9a0271-30ab-43b0-a1c0-0a7c1bf0d489",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Jessie Reyez",
@@ -1388,79 +1710,61 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/32dec5e9-4f3b-4f1d-afc8-4d49a5c6a685",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Tegan and Sara",
+    "artist": "Fucked Up",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "AB",
-    "release_title": "A December to Remember",
-    "release_type": "Single",
-    "release_date": "2026-11-06",
-    "primary_genre": "Pop",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Superclose",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/13d6864d-35a7-4bd0-ae25-64fa6247ce3a",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Tegan and Sara",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "AB",
-    "release_title": "I Love Christmas",
-    "release_type": "Single",
-    "release_date": "2026-11-06",
-    "primary_genre": "Pop",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Superclose",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/d06e60d8-3ee3-463c-9ed1-1bb60aeacb62",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Hollywood Porn Stars",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Endless Age",
+    "artist_province": "ON",
+    "release_title": "Québec City",
     "release_type": "Album",
     "release_date": "2026-11-06",
-    "primary_genre": "Other",
+    "primary_genre": "Punk",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Le Cèpe Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/940b55a7-4c87-42fa-97b3-2fdb9568ba5d",
-    "date_added": "2026-12-15"
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/d4c6811a-f43a-48d1-a5e8-e02f8020048b",
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "modest by default",
+    "artist": "Finger Eleven",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "inner harassment",
+    "artist_province": "ON",
+    "release_title": "Last Night on Earth (deluxe)",
     "release_type": "Album",
     "release_date": "2026-11-06",
-    "primary_genre": "Other",
+    "primary_genre": "Rock",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "No Problema Tapes",
+    "label": "Better Noise Music",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/cc6fdcc6-c149-45d9-8c5b-78bc9ab4974b",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/74b05df8-8257-45b7-b56b-fdee25491a2c",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Comeback Kid",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "MB",
+    "release_title": "Chosen Hell",
+    "release_type": "Album",
+    "release_date": "2026-11-06",
+    "primary_genre": "Metal",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "SharpTone Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/ea1fbac8-3f8a-4934-8a8e-b9b8c3531eab",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Tenille Townes",
@@ -1478,7 +1782,7 @@
     "label": "Township Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/b40ad480-0e16-490e-9878-ba226f1556bf",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "TheHonestGuy",
@@ -1496,14 +1800,14 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/1218b300-b4f3-4059-83de-8324bfac55b0",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Domenico Scarlatti & Angela Hewitt",
+    "artist": "untitled (halo)",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Sonatas, Vol. 3",
+    "release_title": "untitled (halo)",
     "release_type": "Album",
     "release_date": "2026-11-06",
     "primary_genre": "Other",
@@ -1511,10 +1815,46 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Hyperion",
+    "label": "Dirty Hit",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/0dd4fac2-808a-41b4-89c1-f2e881f34b1b",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/1fe0c6ab-b64a-4998-b511-a493c58b425c",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "SonReal",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "Banger After Banger",
+    "release_type": "Single",
+    "release_date": "2026-11-06",
+    "primary_genre": "Hip-Hop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Honest Work Inc",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/c4fde6c0-2e17-4a60-88f6-7b466476ffa7",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Yoo Doo Right",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "QC",
+    "release_title": "Build and Rest by the Shepherd’s Light",
+    "release_type": "Album",
+    "release_date": "2026-11-06",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Mothland Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/d203cdc3-2235-4cc5-9c5f-cfccad34120d",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Bobby Rush",
@@ -1532,43 +1872,25 @@
     "label": "Craft Recordings",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/8012ee97-104d-4612-859d-7525ddd54e18",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Snow tha Product",
+    "artist": "DijahSB",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "Next Time, Believe Me",
+    "artist_province": "ON",
+    "release_title": "Why Die When You Can Dance?",
     "release_type": "Album",
     "release_date": "2026-11-06",
-    "primary_genre": "Other",
+    "primary_genre": "Hip-Hop",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Universal Music Latino",
+    "label": "Awesome Productions",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/f0f6f1a1-167c-47d4-8233-07ae08a2c0e1",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Big Wreck",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "NS",
-    "release_title": "The Pleasure and the Greed",
-    "release_type": "Album",
-    "release_date": "2026-11-06",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Round Hill Music",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/ed0d3f1c-ed5b-44c6-b594-4d5420bbcf8a",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/8a97f96d-7677-4ec9-afd3-d78f22be0dcf",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Big Wreck",
@@ -1586,7 +1908,25 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/4b19ec59-a4dc-4a90-88da-709f7bbbe57a",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Big Wreck",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "NS",
+    "release_title": "The Pleasure and the Greed",
+    "release_type": "Album",
+    "release_date": "2026-11-06",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Round Hill Music",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/ed0d3f1c-ed5b-44c6-b594-4d5420bbcf8a",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "SLANDER & Excision & Blanke",
@@ -1604,7 +1944,7 @@
     "label": "Heaven Sent",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/17bd293a-2151-4b0f-a939-883f5d8bc7d3",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Big Wreck & Chad Kroeger",
@@ -1622,7 +1962,7 @@
     "label": "Round Hill Music",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e2e81956-363e-4c50-a86c-9b5269249a6d",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Saya Gray",
@@ -1640,7 +1980,7 @@
     "label": "Dirty Hit",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e9edd887-505e-4385-91c1-e368f9d83a3a",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Walk off the Earth",
@@ -1658,7 +1998,7 @@
     "label": "DOOGOOD",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/859339eb-5e39-40cf-9420-2159a3ccf77b",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "This Is What I Hear When You Talk & Una Persson",
@@ -1676,7 +2016,25 @@
     "label": "The Museum of Viral Memory",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/649ddc4b-1f5f-4b45-aa53-5e3e10c7b272",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Videomancer & Levia & Fox Rush",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Thousand Nights",
+    "release_type": "Single",
+    "release_date": "2026-11-02",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/eb9155ce-44b1-4956-bd8e-1c43d5afb4dc",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Videomancer & Levia & Fox Rush & 重音テト",
@@ -1694,43 +2052,7 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/c364ea4f-e41e-463d-b4c1-f77b7d4bf811",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "PM & XO All STARS",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "The Streetz Most Wanted",
-    "release_type": "Album",
-    "release_date": "2026-11-01",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "XtraOrdinary Entertainment",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/8495489f-1480-4573-9919-005fd157f868",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Passenger",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Wild Love",
-    "release_type": "Album",
-    "release_date": "2026-11",
-    "primary_genre": "Folk",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Black Crow Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/832f79ff-619d-482f-8686-98d4f8e897f7",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Una Persson",
@@ -1748,25 +2070,25 @@
     "label": "The Museum of Viral Memory",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/b0647937-cd4d-4063-bf6e-7a35da02e054",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "SaGa!",
+    "artist": "Gordon Lightfoot",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "penumbra.",
-    "release_type": "Single",
-    "release_date": "2026-11-01",
-    "primary_genre": "Other",
+    "artist_province": "ON",
+    "release_title": "Cold on the Shoulder",
+    "release_type": "Album",
+    "release_date": "2026-11",
+    "primary_genre": "Folk",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "[no label]",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/ef5dcfc6-db20-4487-aa7c-58c092de7594",
-    "date_added": "2026-12-15"
+    "label": "Rhino",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/89087fe2-8749-4de2-bce0-0002223e5164",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "The Weeknd & 王菲",
@@ -1784,7 +2106,7 @@
     "label": "Republic Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/e8e33175-b2e2-414c-8d89-962205a0d809",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Sara Diana",
@@ -1802,14 +2124,32 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/cc814b65-5222-4bda-a1e6-1ef28a6d62ad",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Videomancer & Levia & Fox Rush",
+    "artist": "Willyynova & Mike Shabb",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Thousand Nights",
+    "release_title": "THE VOYNICH MANUSCRIPT",
+    "release_type": "Album",
+    "release_date": "2026-10-31",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/ddf2b35b-24af-4111-81b6-588c85de9e2e",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Kirara Magic",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "No Exit",
     "release_type": "Single",
     "release_date": "2026-10-31",
     "primary_genre": "Other",
@@ -1819,62 +2159,26 @@
     ],
     "label": "[no label]",
     "independent": true,
-    "source_url": "https://musicbrainz.org/release/0b8b642c-16ef-4e1c-883a-4e5c9c6142bd",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/55fd9a88-6450-4180-a9c4-9802287a698b",
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Romero",
+    "artist": "Bad Waitress",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "ON",
-    "release_title": "Poltergeist",
-    "release_type": "EP",
-    "release_date": "2026-10-30",
-    "primary_genre": "R&B / Soul",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "[no label]",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/0a2cb1bb-472d-4aba-9709-72df2b506f53",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Elliott Murphy & The Normandy All Stars",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Dressing Room",
+    "release_title": "In The Hollow",
     "release_type": "Album",
     "release_date": "2026-10-30",
-    "primary_genre": "Other",
+    "primary_genre": "Punk",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Murphyland",
+    "label": "Stomp Records",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/91b5acc5-de2d-449a-a8fb-959d91761555",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Nickelback",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "AB",
-    "release_title": "Everything Under the Sun",
-    "release_type": "Album",
-    "release_date": "2026-10-30",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Virgin Music Group",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/6dd9161a-2211-437e-bdbf-243bacbf33c5",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/16d089d4-579f-4610-911d-0c4598dade1f",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Tiga & Fcukers & Chris Lake",
@@ -1892,14 +2196,54 @@
     "label": "Secret City Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/30b8f1b8-53db-46d9-9d6c-c0f5aba0db1f",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Elisabeth Vatn & Sanskriti Shrestha & Anders Erik Røine & Mikael Marin",
+    "artist": "Dan Mangan",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "Goodbye, America",
+    "release_type": "Single",
+    "release_date": "2026-10-30",
+    "primary_genre": "Folk",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/5b909afe-dbe2-46d0-82ae-2aa5888e91c3",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Magic Orange",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Mellom fjell",
+    "release_title": "The Yearning To Have And The Boredom Of Possessing",
+    "release_type": "Single",
+    "release_date": "2026-10-30",
+    "primary_genre": "Electronic",
+    "subgenres": [
+      "Electronic",
+      "Experimental",
+      "Electronic"
+    ],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/8e90ee24-4466-476d-85cd-5acfcf39e20c",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "RIP Magic",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "1,2,3",
     "release_type": "Album",
     "release_date": "2026-10-30",
     "primary_genre": "Other",
@@ -1907,28 +2251,10 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "ta:lik",
+    "label": "section1",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/8f553c95-10c3-4166-8934-6686419b1db6",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "2nd Grade",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Girls and Boys",
-    "release_type": "Album",
-    "release_date": "2026-10-30",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Lame-O Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/267cd523-d744-4d56-9912-fc5e6783d1e2",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/aff2d817-7d72-4ee5-a758-dbdabca27df1",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Delerium & Magic Wands",
@@ -1946,32 +2272,14 @@
     "label": "Metropolis Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/02107f81-0101-4120-9e7e-594241d1bdef",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Connor Price & Kaien Nuen",
+    "artist": "2nd Grade",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "24hrs in Shanghai",
-    "release_type": "Single",
-    "release_date": "2026-10-30",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "4 of Clubs LLC",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/76dca2d1-a4a6-4e8c-b34a-0b9e4a4cffe5",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Young Eman",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "BINE",
+    "release_title": "Girls and Boys",
     "release_type": "Album",
     "release_date": "2026-10-30",
     "primary_genre": "Other",
@@ -1979,17 +2287,17 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "September Recordings",
+    "label": "Lame-O Records",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/34c93ba3-7cc4-4b15-ab78-6f138d07cda7",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/267cd523-d744-4d56-9912-fc5e6783d1e2",
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Passenger 10",
+    "artist": "Sacha Harland",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "Mama Se",
+    "release_title": "Ready to Go",
     "release_type": "Single",
     "release_date": "2026-10-30",
     "primary_genre": "Other",
@@ -1997,10 +2305,10 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Enormous Tunes",
+    "label": "EXTATIC Records",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/ed64e92d-625a-4a25-bbe8-877308bae2c7",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/28a083e4-8f93-49e8-8604-27f97799abe3",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Drag Talk",
@@ -2020,7 +2328,25 @@
     "label": "MNRK Heavy",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/617dadd3-d43f-4478-a595-7deed826dd63",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Terri Clark",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "AB",
+    "release_title": "Live From the Ryman",
+    "release_type": "Album",
+    "release_date": "2026-10-30",
+    "primary_genre": "Country",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Bare Track Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/7dcb4bca-32d5-4b3a-8e6e-98896024dee8",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Sue Foley",
@@ -2038,7 +2364,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/f7d7b3e3-07bc-44fe-9917-f587575077c4",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Ed Rush & EKWOLS",
@@ -2056,7 +2382,7 @@
     "label": "Evolution Chamber",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/6fd05e9a-c951-45e7-8b59-c2655611a2a9",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Stephen Rush & Rafael Toral",
@@ -2074,7 +2400,7 @@
     "label": "Infrequent Seams",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/3176056d-0014-42f6-938c-43aef62c9724",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Mystic Tea Party",
@@ -2094,7 +2420,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/d3433259-e4d0-40c7-8407-9274973af683",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Juice Webster",
@@ -2112,7 +2438,7 @@
     "label": "Cohort Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/0ab70ee6-116e-44ef-b988-a81129d544e7",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "K-OS",
@@ -2130,7 +2456,25 @@
     "label": "",
     "independent": false,
     "source_url": "https://music.apple.com/ca/album/blackneck-ep/6832652628?uo=4",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Pamex & Armin van Buuren & SACHA",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Everlasting (Pamex Remix)",
+    "release_type": "Single",
+    "release_date": "2026-10-29",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/ea217d4d-62d4-4be5-97eb-011f72f20fcf",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "CODE RUSH",
@@ -2148,7 +2492,25 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/fe3c06c0-2d3b-4245-99d5-14d836d50dbe",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Bryan Adams",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "Lake Ontario",
+    "release_type": "EP",
+    "release_date": "2026-10-28",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Bad Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/b7c973f5-1c41-4e91-954e-14cab4e03b46",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Talk=Trouble",
@@ -2166,7 +2528,7 @@
     "label": "Language Instinct",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/8fac774e-2332-4006-ac8e-7d4e52c4bda6",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Defunk & Noetika & Def3",
@@ -2184,25 +2546,7 @@
     "label": "WAKAAN",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/31dedac3-3d7b-4a69-a828-b8a5f85b863c",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Pearson Sound & Marie Davidson",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Heat",
-    "release_type": "Single",
-    "release_date": "2026-10-27",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Pearson Sound",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/c43e5dfc-025b-459a-92de-66d07694bb96",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "一家Dumb Rock!",
@@ -2220,7 +2564,25 @@
     "label": "BUSHIROAD MUSIC",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/a9e9afe8-8bb7-4d1c-9c14-91e0585f1ebf",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Ghostkeeper",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "AB",
+    "release_title": "Balloon Moon",
+    "release_type": "Album",
+    "release_date": "2026-10-27",
+    "primary_genre": "Rock",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Victory Pool",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/846ef475-92e8-47da-b345-ae829d622b60",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Blurred City Lights",
@@ -2238,7 +2600,25 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/5f084741-9280-4be3-b3db-a7db8256d7e9",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Modified Magic & Void Mage",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Aos Sídhe",
+    "release_type": "EP",
+    "release_date": "2026-10-26",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/67eae047-0472-4d34-b371-a7ac0c79b066",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Lighthouse Sparrows",
@@ -2256,7 +2636,7 @@
     "label": "Samsara Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/10accda4-c3ab-4cd4-a34e-54fa68772404",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "City of Lights",
@@ -2274,7 +2654,7 @@
     "label": "Pride & Joy Music",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/b208623e-a8b2-4c17-883e-ecb701309b80",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "BIJOU & BYOR & Last Lights",
@@ -2292,7 +2672,25 @@
     "label": "Lip Service",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/46b2a1d9-e572-4aca-a185-4d07d59b2a96",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Alanis Morissette & Trans Voices",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Rest (Live in London)",
+    "release_type": "Single",
+    "release_date": "2026-10-23",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Epiphany Music LLC",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/64ccf827-5f21-40bf-9ac3-07830a94924b",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "JP Saxe",
@@ -2310,7 +2708,7 @@
     "label": "StarkerSaxeSongs, LLC",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/3b4d3302-5955-4ac9-b540-ae41dfb114f5",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Jessie Reyez",
@@ -2328,7 +2726,7 @@
     "label": "Island",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/6f01259d-4467-4b16-9ae4-0c15962cfe4d",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Lennon Stella",
@@ -2350,14 +2748,14 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/362715b8-6b71-4789-afac-b5983368bf05",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Vivid Stars Forgotten",
+    "artist": "Jeffrey Silverstein",
     "artist_country": "CA",
     "artist_city": "",
     "artist_province": "",
-    "release_title": "The Resonant Field",
+    "release_title": "Doggone",
     "release_type": "Album",
     "release_date": "2026-10-23",
     "primary_genre": "Other",
@@ -2365,10 +2763,10 @@
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "EC Underground",
+    "label": "Full Time Hobby",
     "independent": false,
-    "source_url": "https://musicbrainz.org/release/07660c11-1a97-419b-8fb9-f48f47090d10",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/825edc52-5e85-40f9-aeff-58d2d7edbbf6",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Shirley Grimes",
@@ -2386,7 +2784,7 @@
     "label": "Offshore Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/91b5b63b-f6c9-4283-9efb-3dccb5a64f02",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Donovan Woods & Charlotte Cornfield",
@@ -2404,43 +2802,79 @@
     "label": "Meant Well",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/951975b2-ee61-4e56-ae16-ccaed3b52750",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Jim Guthrie",
+    "artist": "Halo Boy",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Cataclismo (Original Video Game Soundtrack)",
-    "release_type": "Album",
+    "artist_province": "",
+    "release_title": "GO! DEMONIC",
+    "release_type": "Single",
     "release_date": "2026-10-23",
-    "primary_genre": "Folk",
+    "primary_genre": "Other",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "Dark Flute",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/2eb449c8-5767-443f-9770-d0ae5cf1a749",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Jim Guthrie",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Cataclismo (Original Soundtrack)",
-    "release_type": "Album",
-    "release_date": "2026-10-23",
-    "primary_genre": "Folk",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "[no label]",
+    "label": "",
     "independent": true,
-    "source_url": "https://musicbrainz.org/release/2774295f-9b83-4b9d-8baa-dc6e4a71b117",
-    "date_added": "2026-12-15"
+    "source_url": "https://musicbrainz.org/release/4228a7a1-d490-4adf-b17f-a8ff73d133fc",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Luna Elle",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "ON",
+    "release_title": "R.S.V.P.",
+    "release_type": "Album",
+    "release_date": "2026-10-23",
+    "primary_genre": "R&B / Soul",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/6d1bc802-72dc-46d6-a59e-6d0be726c599",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Rêve",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Church of Sound",
+    "release_type": "Single",
+    "release_date": "2026-10-23",
+    "primary_genre": "Other",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Physical Presents",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/86308265-f0b5-4936-96f3-2296860142e3",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Comment Debord",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "QC",
+    "release_title": "DES FOIS DANSER",
+    "release_type": "Album",
+    "release_date": "2026-10-23",
+    "primary_genre": "Electronic",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Audiogram",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/d3fef134-d05e-42b6-80f6-62f4511003db",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Allie X",
@@ -2458,7 +2892,7 @@
     "label": "[no label]",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/7b4509cc-51cb-4ca2-a4b3-9df24bf2d1b7",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Rush",
@@ -2476,7 +2910,7 @@
     "label": "Mobile Fidelity Sound Lab",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/426d8f71-eea4-4525-b38b-0606868d8fc7",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Big Rush",
@@ -2494,7 +2928,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/d4d223c6-f70e-4550-874c-78f0a08b8c93",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Rush-Awa & MashBeatz & DJ Sliqe",
@@ -2512,61 +2946,7 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/5b9fe577-a1cb-4c7f-a15a-d3f7e7a5f8aa",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Kirby HateBerry",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Somatic Invocation",
-    "release_type": "Single",
-    "release_date": "2026-10-22",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Agavond Records",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/28c2163a-b327-45e5-bb5f-5ddcbb4a7ea7",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Metric",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "ON",
-    "release_title": "Romanticize the Dive (From the Netflix Series \"Nobody Wants This\" Season 3)",
-    "release_type": "Single",
-    "release_date": "2026-10-22",
-    "primary_genre": "Rock",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Atlantic",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/50a411d9-0484-4448-b0e1-06ca990306e8",
-    "date_added": "2026-12-15"
-  },
-  {
-    "artist": "Percussion All Stars",
-    "artist_country": "CA",
-    "artist_city": "",
-    "artist_province": "",
-    "release_title": "Velvet Brass & Percussion - The Complete Albums",
-    "release_type": "Album",
-    "release_date": "2026-10-22",
-    "primary_genre": "Other",
-    "subgenres": [],
-    "platforms": [
-      "MusicBrainz"
-    ],
-    "label": "Moochin' About",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/74823194-6ea9-4c34-9aed-cc187c090df8",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Purity Ring",
@@ -2584,7 +2964,61 @@
     "label": "The Fellowship",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/0da9cd02-19f1-4d4d-847a-d03d8157d737",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Tommy Genesis",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "LORE",
+    "release_type": "Single",
+    "release_date": "2026-10-22",
+    "primary_genre": "Hip-Hop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Today Is Vintage",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/7cde8adb-8e51-451a-8beb-204e050dccc2",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Tate McRae",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "AB",
+    "release_title": "Housewife (live from the Victoria’s Secret Fashion Show 2026)",
+    "release_type": "Single",
+    "release_date": "2026-10-21",
+    "primary_genre": "Pop",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "RCA",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/d1c96d04-ff2e-4a7d-b3e0-407c12900f07",
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Devin Townsend",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "BC",
+    "release_title": "War Beyond Words (The War – live)",
+    "release_type": "Single",
+    "release_date": "2026-10-21",
+    "primary_genre": "Metal",
+    "subgenres": [],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Inside Out Music",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/74643d28-1e0d-46e3-adef-8ffca81c7e31",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Ryan Hemsworth",
@@ -2602,43 +3036,43 @@
     "label": "Topshelf Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/c82735d4-491f-418d-8825-15969e223f6b",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Tate McRae",
+    "artist": "Liza",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "AB",
-    "release_title": "Housewife (live from the Victoria’s Secret Fashion Show 2026)",
+    "artist_province": "ON",
+    "release_title": "DE4TH",
     "release_type": "Single",
-    "release_date": "2026-10-20",
-    "primary_genre": "Pop",
+    "release_date": "2026-10-21",
+    "primary_genre": "R&B / Soul",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "RCA",
-    "independent": false,
-    "source_url": "https://musicbrainz.org/release/1bf69c77-0e82-4bc9-8f14-b3e5cc90721e",
-    "date_added": "2026-12-15"
+    "label": "[no label]",
+    "independent": true,
+    "source_url": "https://musicbrainz.org/release/fbe6b9b8-4cc2-4c68-872f-13c6eeb7a9bc",
+    "date_added": "2026-12-16"
   },
   {
-    "artist": "Anders Højgaard",
+    "artist": "Colin Stetson",
     "artist_country": "CA",
     "artist_city": "",
-    "artist_province": "",
-    "release_title": "Lidt Af Dig, Lidt Af Dem",
-    "release_type": "EP",
+    "artist_province": "QC",
+    "release_title": "Mayday: Soundtrack From the Apple Original Film",
+    "release_type": "Album",
     "release_date": "2026-10-20",
-    "primary_genre": "Other",
+    "primary_genre": "Jazz",
     "subgenres": [],
     "platforms": [
       "MusicBrainz"
     ],
-    "label": "",
-    "independent": true,
-    "source_url": "https://musicbrainz.org/release/18c10b4d-5cb9-481d-896b-cae705455574",
-    "date_added": "2026-12-15"
+    "label": "La‐La Land Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/cbea4dac-8a51-4480-b794-6a0a653dd872",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "Sasha Cay",
@@ -2656,7 +3090,28 @@
     "label": "Mint Records",
     "independent": false,
     "source_url": "https://musicbrainz.org/release/9a95f97c-81f2-430c-abf9-83b91236ab8f",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
+  },
+  {
+    "artist": "Sacha Mullin",
+    "artist_country": "CA",
+    "artist_city": "",
+    "artist_province": "",
+    "release_title": "Social Touch",
+    "release_type": "Album",
+    "release_date": "2026-10-19",
+    "primary_genre": "Pop",
+    "subgenres": [
+      "Experimental",
+      "Pop"
+    ],
+    "platforms": [
+      "MusicBrainz"
+    ],
+    "label": "Dipterid Records",
+    "independent": false,
+    "source_url": "https://musicbrainz.org/release/bdd39dee-93fd-48fe-bbcc-4e6965ee46ec",
+    "date_added": "2026-12-16"
   },
   {
     "artist": "BEE! the Band",
@@ -2674,6 +3129,6 @@
     "label": "",
     "independent": true,
     "source_url": "https://musicbrainz.org/release/de84ae6f-4958-4cc4-8b5a-a42bb7039174",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-16"
   }
 ]
