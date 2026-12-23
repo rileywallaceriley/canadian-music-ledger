@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-22T14:52:31.092Z",
-  "total_releases_last_7_days": 6,
-  "total_releases_last_30_days": 37,
+  "generated_at": "2026-12-23T14:46:02.425Z",
+  "total_releases_last_7_days": 3,
+  "total_releases_last_30_days": 21,
   "by_genre": {
-    "Other": 21,
-    "Pop": 3,
-    "Electronic": 2,
-    "Punk": 1,
-    "Rock": 6,
+    "R&B / Soul": 3,
+    "Other": 8,
     "Hip-Hop": 3,
-    "R&B / Soul": 1
+    "Rock": 4,
+    "Jazz": 1,
+    "Pop": 1,
+    "Electronic": 1
   },
   "by_province": {
-    "Unknown": 22,
-    "Ontario": 8,
+    "Ontario": 6,
+    "Unknown": 10,
     "Quebec": 3,
-    "Nova Scotia": 2,
     "British Columbia": 2
   },
-  "independent_count": 12,
-  "label_count": 25
+  "independent_count": 3,
+  "label_count": 18
 }
